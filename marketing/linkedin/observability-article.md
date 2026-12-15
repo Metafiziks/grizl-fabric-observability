@@ -1,4 +1,4 @@
-# I Faked an Outage. My AI Fixed It by Building the Thing That Was Broken.
+# I staged a fire in a building that wasn't there, and the fire department built the building.
 
 *A prequel. Before I was making agents keep secrets, I was trying to get an app to tell me when it was on fire. Three data platforms, one smoke alarm, and a coding agent with no concept of "that doesn't exist."*
 
